@@ -182,15 +182,15 @@
   </style>
 </head>
 <body>
- <nav class="top-nav-boxes">
-  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Homepage/">Homepage</a>
-  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Basic-Info/">Basic Info</a>
-  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Video/">Intro Video</a>
-  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Form-Fillout/">Form Fillout</a>
-  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Responsive-Design/">Responsive</a>
-  <a href="https://gavinkruegeljan23-ops.github.io/Website-FInal-Grid-Layout/">Grid Layout</a>
-  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Animation/">Animation</a>
-</nav>
+  <nav class="top-nav-boxes">
+    <a class="nav-box active" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Homepage/">Homepage</a>
+    <a class="nav-box" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Basic-Info/">Basic Info</a>
+    <a class="nav-box" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Video/">Intro Video</a>
+    <a class="nav-box" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Form-Fillout/">Form Fillout</a>
+    <a class="nav-box" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Responsive-Design/">Responsive</a>
+    <a class="nav-box" href="https://gavinkruegeljan23-ops.github.io/Website-FInal-Grid-Layout/">Grid Layout</a>
+    <a class="nav-box" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Animation/">Animation</a>
+  </nav>
 
   <main class="page-card">
     <section class="hero">
@@ -200,47 +200,48 @@
       </p>
     </section>
     <div class="sections-grid">
-      <a href="basic.html" class="page-tile">
+      <a class="page-tile" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Basic-Info/">
         <div>
           <h2>Basic Info</h2>
           <p>Skyline photography, drop-cap typography, and reflections on everyday city routines and evening calm.</p>
         </div>
         <span class="tile-link">Open Basic Info &rarr;</span>
       </a>
-  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Basic-Info/">Basic Info</a>
+      <a class="page-tile" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Video/">
         <div>
           <h2>Intro Video</h2>
           <p>A widescreen introduction to the Urban City Living theme and metropolitan pace.</p>
         </div>
         <span class="tile-link">Open Intro Video &rarr;</span>
       </a>
-    <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Video/">Intro Video</a>
+      <a class="page-tile" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Form-Fillout/">
         <div>
           <h2>Form Fillout</h2>
           <p>Interactive contact form featuring contact fields, OS choices, service checkboxes, and timeframe options.</p>
         </div>
         <span class="tile-link">Open Form Fillout &rarr;</span>
       </a>
-  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Form-Fillout/">Form Fillout</a>
+      <a class="page-tile" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Responsive-Design/">
         <div>
           <h2>Responsive</h2>
           <p>Desktop and mobile media queries (&le; 750px) paired with vertical city architecture photography.</p>
         </div>
         <span class="tile-link">Open Responsive &rarr;</span>
-      </a>  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Responsive-Design/">Responsive</a>
+      </a>
+      <a class="page-tile" href="https://gavinkruegeljan23-ops.github.io/Website-FInal-Grid-Layout/">
         <div>
           <h2>Grid Layout</h2>
           <p>A 2&times;2 square CSS Grid photo showcase displaying four urban photos cleanly aligned.</p>
         </div>
         <span class="tile-link">Open Grid Layout &rarr;</span>
       </a>
-    <a href="https://gavinkruegeljan23-ops.github.io/Website-FInal-Grid-Layout/">Grid Layout</a>
+      <a class="page-tile" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Animation/">
         <div>
           <h2>Animation</h2>
           <p>A layered night skyline stage with a red sports car driving forward across the street.</p>
         </div>
         <span class="tile-link">Open Animation &rarr;</span>
-      <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Animation/">Animation</a>
+      </a>
     </div>
   </main>
 
