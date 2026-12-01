@@ -184,7 +184,7 @@
 <body>
   <nav class="top-nav-boxes" aria-label="Page Navigation">
     <a href="index.html" class="nav-box active">Homepage</a>
-    <a href="basic.html" class="nav-box">Basic Info</a> https://gavinkruegeljan23-ops.github.io/Urban-City-Living-Web-Site-Final-1/
+    <a href="basic.html" class="nav-box">Basic Info</a> 
     <a href="video.html" class="nav-box">Intro Video</a> 
     <a href="form.html" class="nav-box">Form Fillout</a>
     <a href="responsive.html" class="nav-box">Responsive</a>
