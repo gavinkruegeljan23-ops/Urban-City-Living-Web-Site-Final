@@ -1,8 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-PSJBFR4C"></script>
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=GTM-PSJBFR4C"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -205,48 +203,48 @@
           <h2>Basic Info</h2>
           <p>Skyline photography, drop-cap typography, and reflections on everyday city routines and evening calm.</p>
         </div>
-        <span class="tile-link">Open Basic Info &rarr;</span>
+        <span class="tile-link">Open Basic Info →</span>
       </a>
       <a class="page-tile" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Video/">
         <div>
           <h2>Intro Video</h2>
           <p>A widescreen introduction to the Urban City Living theme and metropolitan pace.</p>
         </div>
-        <span class="tile-link">Open Intro Video &rarr;</span>
+        <span class="tile-link">Open Intro Video →</span>
       </a>
       <a class="page-tile" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Form-Fillout/">
         <div>
           <h2>Form Fillout</h2>
           <p>Interactive contact form featuring contact fields, OS choices, service checkboxes, and timeframe options.</p>
         </div>
-        <span class="tile-link">Open Form Fillout &rarr;</span>
+        <span class="tile-link">Open Form Fillout →</span>
       </a>
       <a class="page-tile" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Responsive-Design/">
         <div>
           <h2>Responsive</h2>
-          <p>Desktop and mobile media queries (&le; 750px) paired with vertical city architecture photography.</p>
+          <p>Desktop and mobile media queries (≤ 750px) paired with vertical city architecture photography.</p>
         </div>
-        <span class="tile-link">Open Responsive &rarr;</span>
+        <span class="tile-link">Open Responsive →</span>
       </a>
       <a class="page-tile" href="https://gavinkruegeljan23-ops.github.io/Website-FInal-Grid-Layout/">
         <div>
           <h2>Grid Layout</h2>
-          <p>A 2&times;2 square CSS Grid photo showcase displaying four urban photos cleanly aligned.</p>
+          <p>A 2×2 square CSS Grid photo showcase displaying four urban photos cleanly aligned.</p>
         </div>
-        <span class="tile-link">Open Grid Layout &rarr;</span>
+        <span class="tile-link">Open Grid Layout →</span>
       </a>
       <a class="page-tile" href="https://gavinkruegeljan23-ops.github.io/Website-Final-Animation/">
         <div>
           <h2>Animation</h2>
           <p>A layered night skyline stage with a red sports car driving forward across the street.</p>
         </div>
-        <span class="tile-link">Open Animation &rarr;</span>
+        <span class="tile-link">Open Animation →</span>
       </a>
     </div>
   </main>
 
   <footer class="site-footer">
-    &copy; 2026 Gavin Kruegel | Urban City Living
+    © 2026 Gavin Kruegel | Urban City Living
   </footer>
-</body>
-</html>
+
+</body></html>
