@@ -139,15 +139,15 @@
     </style>
 </head>
 <body>
-    <nav class="top-nav-boxes" aria-label="Page Navigation">
-        <a href="index.html" class="nav-box">Homepage</a>
-        <a href="basic.html" class="nav-box">Basic Info</a>
-        <a href="video.html" class="nav-box">Intro Video</a>
-        <a href="form.html" class="nav-box">Form Fillout</a>
-        <a href="responsive.html" class="nav-box active">Responsive</a>
-        <a href="grid.html" class="nav-box">Grid Layout</a>
-        <a href="animation.html" class="nav-box">Animation</a>
-    </nav>
+   <nav class="top-nav-boxes">
+  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Homepage/">Homepage</a>
+  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Basic-Info/">Basic Info</a>
+  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Video/">Intro Video</a>
+  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Form-Fillout/">Form Fillout</a>
+  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Responsive-Design/">Responsive</a>
+  <a href="https://gavinkruegeljan23-ops.github.io/Website-FInal-Grid-Layout/">Grid Layout</a>
+  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Animation/">Animation</a>
+</nav>
 
     <div class="page-container">
         <div class="content-area">
