@@ -207,41 +207,40 @@
         </div>
         <span class="tile-link">Open Basic Info &rarr;</span>
       </a>
-      <a href="video.html" class="page-tile">
+  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Basic-Info/">Basic Info</a>
         <div>
           <h2>Intro Video</h2>
           <p>A widescreen introduction to the Urban City Living theme and metropolitan pace.</p>
         </div>
         <span class="tile-link">Open Intro Video &rarr;</span>
       </a>
-      <a href="form.html" class="page-tile">
+    <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Video/">Intro Video</a>
         <div>
           <h2>Form Fillout</h2>
           <p>Interactive contact form featuring contact fields, OS choices, service checkboxes, and timeframe options.</p>
         </div>
         <span class="tile-link">Open Form Fillout &rarr;</span>
       </a>
-      <a href="responsive.html" class="page-tile">
+  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Form-Fillout/">Form Fillout</a>
         <div>
           <h2>Responsive</h2>
           <p>Desktop and mobile media queries (&le; 750px) paired with vertical city architecture photography.</p>
         </div>
         <span class="tile-link">Open Responsive &rarr;</span>
-      </a>
-      <a href="grid.html" class="page-tile">
+      </a>  <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Responsive-Design/">Responsive</a>
         <div>
           <h2>Grid Layout</h2>
           <p>A 2&times;2 square CSS Grid photo showcase displaying four urban photos cleanly aligned.</p>
         </div>
         <span class="tile-link">Open Grid Layout &rarr;</span>
       </a>
-      <a href="animation.html" class="page-tile">
+    <a href="https://gavinkruegeljan23-ops.github.io/Website-FInal-Grid-Layout/">Grid Layout</a>
         <div>
           <h2>Animation</h2>
           <p>A layered night skyline stage with a red sports car driving forward across the street.</p>
         </div>
         <span class="tile-link">Open Animation &rarr;</span>
-      </a>
+      <a href="https://gavinkruegeljan23-ops.github.io/Website-Final-Animation/">Animation</a>
     </div>
   </main>
 
